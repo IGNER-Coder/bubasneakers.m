@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  /* --- BUBASNEAKERS PALETTE --- */
+  --color-black: #09090b;       
+  --color-white: #ffffff;
+  --color-off-white: #fafafa;
+  --color-concrete: #71717a;    
+  --color-electric-blue: #2563EB; 
+
+  /* --- FONTS --- */
+  --font-oswald: var(--font-oswald); 
+  --font-sans: var(--font-inter);
+}
+
+/* --- GLOBAL STYLES --- */
+body {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide Scrollbar (Optional) */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Fade Animation */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+  animation: fade-in 0.6s ease-out forwards;
+}
+
+/* Slide In Right (For Mobile Menu) */
+@keyframes slide-in-right {
+  from { opacity: 0; transform: translateX(100%); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.animate-slide-in {
+  animation: slide-in-right 0.3s ease-out forwards;
+}
+
+/* Smooth Transitions */
+button, a {
+  transition: all 0.2s ease;
+}
+
+/* Accessibility Focus States */
+*:focus-visible {
+  outline: 2px solid var(--color-electric-blue);
+  outline-offset: 2px;
+}
+/* ... existing styles ... */
+
+@keyframes slide-up-fade {
+  from { 
+    opacity: 0; 
+    transform: translateY(40px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+.animate-slide-up-fade {
+  animation: slide-up-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fade-in 1s ease-out;
+}
