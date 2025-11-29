@@ -5,25 +5,10 @@ import { ArrowRight } from "lucide-react";
 // ----------------------------------------------------------------------
 // ⚠️ FOR VERCEL DEPLOYMENT:
 // 1. Uncomment the real imports below:
-// import Link from "next/link"; 
-// import Image from "next/image";
-//
-// 2. DELETE the "PREVIEW MOCKS" section below.
-// ----------------------------------------------------------------------
+import Link from "next/link"; 
+ import Image from "next/image";
 
-// --- PREVIEW MOCKS (DELETE FOR VERCEL) ---
-const Link = ({ href, children, className, ...props }) => (
-  <a href={href} className={className} {...props}>{children}</a>
-);
-const Image = ({ src, alt, className, fill, style }) => (
-  <img 
-    src={src} 
-    alt={alt} 
-    className={className}
-    style={{ ...style, position: fill ? 'absolute' : 'static', height: '100%', width: '100%', inset: 0, objectFit: 'cover' }} 
-  />
-);
-// ----------------------------------------
+
 
 export default function Hero() {
   return (
@@ -32,7 +17,7 @@ export default function Hero() {
       {/* 1. BACKGROUND IMAGE (EDITORIAL COVER SHOT) */}
       <div className="absolute inset-0">
         <Image
-          src="https://res.cloudinary.com/doevklqj6/image/upload/v1764408817/Hero_Img_rcsgb9.png"
+          src="https://res.cloudinary.com/doevklqj6/image/upload/f_auto,q_auto/v1764408817/Hero_Img_rcsgb9.png"
           alt="Jordan 4 Retro Military Blue sneaker editorial shot"
           fill
           priority
